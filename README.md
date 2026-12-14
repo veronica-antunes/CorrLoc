@@ -10,7 +10,7 @@ Journal of Volcanology and Geothermal Research, 107619, ISSN 0377-0273, DOI: htt
 * scipy version 1.6.1
 * matplotlib version 3.2.2
 
-CorrLoc code was developed to locate weal emergent signals by using the waveform amplitudes instead of picks. The code backprojects the envelope of the cross-correlation function between station pairs to give a likelihood location solution. CorrLoc runs automatically through the continuous data and provides a location probability map for each window segment.
+CorrLoc code was developed to locate weak emergent signals by using the waveform amplitudes instead of picks. The code backprojects the envelope of the cross-correlation function between station pairs to give a likelihood location solution. CorrLoc runs automatically through the continuous data and provides a location probability map for each window segment.
 
 **Installattion:**
 
